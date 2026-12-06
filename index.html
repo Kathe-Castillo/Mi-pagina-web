@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katherine Castillo</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <h1>Katherine Castillo</h1>
+    <p class="subtitulo">Estudiante de Desarrollo de Software · Instituto Superior Tecnológico Cordillera</p>
+    <nav class="botones-nav">
+      <button type="button" class="btn-tab activo" data-seccion="inicio">Inicio</button>
+      <button type="button" class="btn-tab" data-seccion="estudios">Estudios</button>
+      <button type="button" class="btn-tab" data-seccion="practicas">Prácticas</button>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <section id="inicio" class="bloque visible">
+      <h2>Hola, soy Katherine</h2>
+      <p>
+        Soy estudiante de Desarrollo de Software en el Instituto Superior Tecnológico Cordillera.
+        Estoy aprendiendo programación, bases de datos y desarrollo web poco a poco.
+      </p>
+      <button type="button" id="btn-saludo" class="btn-accion">Ver nota rápida</button>
+      <p id="nota-rapida" class="nota oculta">
+        Actualmente sigo practicando HTML, CSS y lógica de programación en mis ratos de estudio.
+      </p>
+    </section>
+
+    <section id="estudios" class="bloque">
+      <h2>Mi formación</h2>
+      <p>
+        Curso la carrera de Desarrollo de Software en el Instituto Superior Tecnológico Cordillera,
+        donde voy reforzando conceptos de software, estructuras y diseño de interfaces.
+      </p>
+    </section>
+
+    <section id="practicas" class="bloque">
+      <h2>Lo que estoy practicando</h2>
+      <p>
+        Haciendo páginas sencillas como esta para entender cómo se ordenan las cajas, los estilos
+        y los comportamientos básicos en la web.
+      </p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Katherine Castillo · Desarrollo de Software</p>
+  </footer>
+
+  <script>
+    const botonesTab = document.querySelectorAll(".btn-tab");
+    const bloques = document.querySelectorAll(".bloque");
+
+    botonesTab.forEach((boton) => {
+      boton.addEventListener("click", () => {
+        const objetivo = boton.getAttribute("data-seccion");
+
+        botonesTab.forEach((b) => b.classList.remove("activo"));
+        boton.classList.add("activo");
+
+        bloques.forEach((bloque) => {
+          bloque.classList.toggle("visible", bloque.id === objetivo);
+        });
+      });
+    });
+
+    const btnSaludo = document.getElementById("btn-saludo");
+    const notaRapida = document.getElementById("nota-rapida");
+
+    btnSaludo.addEventListener("click", () => {
+      notaRapida.classList.toggle("oculta");
+    });
+  </script>
+
+</body>
+</html>
