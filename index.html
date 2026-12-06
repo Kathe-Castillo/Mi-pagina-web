@@ -3,77 +3,167 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Katherine Castillo</title>
+  <title>Katherine Castillo — Desarrollo de Software</title>
   <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
   <header class="cabecera">
     <h1>Katherine Castillo</h1>
-    <p class="subtitulo">Estudiante de Desarrollo de Software · Instituto Superior Tecnológico Cordillera</p>
-    <nav class="botones-nav">
-      <button type="button" class="btn-tab activo" data-seccion="inicio">Inicio</button>
-      <button type="button" class="btn-tab" data-seccion="estudios">Estudios</button>
-      <button type="button" class="btn-tab" data-seccion="practicas">Prácticas</button>
+    <p class="subtitulo">
+      Estudiante de <strong>Desarrollo de Software</strong> · <small>Instituto Superior Tecnológico Cordillera</small>
+    </p>
+    <nav aria-label="Secciones principales">
+      <ul class="menu-nav">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#temas">Lo del curso</a></li>
+        <li><a href="#notas">Notas</a></li>
+        <li><a href="#contacto">Mensaje</a></li>
+      </ul>
     </nav>
   </header>
 
   <main class="contenedor">
-    <section id="inicio" class="bloque visible">
-      <h2>Hola, soy Katherine</h2>
-      <p>
-        Soy estudiante de Desarrollo de Software en el Instituto Superior Tecnológico Cordillera.
-        Estoy aprendiendo programación, bases de datos y desarrollo web poco a poco.
-      </p>
-      <button type="button" id="btn-saludo" class="btn-accion">Ver nota rápida</button>
-      <p id="nota-rapida" class="nota oculta">
-        Actualmente sigo practicando HTML, CSS y lógica de programación en mis ratos de estudio.
-      </p>
+    <section id="inicio" class="tarjeta-principal">
+      <div>
+        <h2>Hola, soy Katherine</h2>
+        <p>
+          Estoy estudiando <strong>Desarrollo de Software</strong> en el Instituto Superior Tecnológico Cordillera.
+          En esta página voy juntando lo que he ido practicando sobre estructura web, estilos y
+          comportamientos básicos con <mark>HTML5, CSS y JavaScript</mark>.
+        </p>
+        <p class="texto-apoyo">
+          <em>Aún sigo aprendiendo paso a paso, probando etiquetas, ordenando cajas y viendo cómo responde el navegador.</em>
+        </p>
+        <div class="acciones">
+          <button type="button" id="btn-nota" class="btn-azul">Mostrar recordatorio</button>
+          <a href="#temas" class="btn-borde">Ver temas</a>
+        </div>
+        <p id="recordatorio" class="mensaje-oculto oculto">
+          Recordatorio: revisar bien las etiquetas semánticas, enlaces relativos y el orden de las reglas en CSS.
+        </p>
+      </div>
+
+      <aside class="panel-lateral">
+        <h3>Resumen rápido</h3>
+        <ul class="lista-simple">
+          <li><strong>Nombre:</strong> Katherine Castillo</li>
+          <li><strong>Carrera:</strong> Desarrollo de Software</li>
+          <li><strong>Institución:</strong> IST Cordillera</li>
+          <li><strong>Base web:</strong> HTML5 + CSS + JS</li>
+        </ul>
+      </aside>
     </section>
 
-    <section id="estudios" class="bloque">
-      <h2>Mi formación</h2>
-      <p>
-        Curso la carrera de Desarrollo de Software en el Instituto Superior Tecnológico Cordillera,
-        donde voy reforzando conceptos de software, estructuras y diseño de interfaces.
+    <section id="temas" class="seccion">
+      <h2>Temas del curso que voy aplicando</h2>
+      <p class="descripcion-seccion">
+        Algunos conceptos básicos de la web que aparecen en las prácticas y evaluaciones del módulo.
       </p>
+
+      <div class="rejilla-cards">
+        <article class="card">
+          <h3>Estructura y etiquetas</h3>
+          <p>
+            Uso de <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>,
+            <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code> y <code>&lt;footer&gt;</code> para organizar el contenido.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Estilos y cajas</h3>
+          <p>
+            Manejo de colores en negro y azul, márgenes, rellenos, bordes y distribución flexible con CSS.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>URLs, enlaces e interacción</h3>
+          <p>
+            Enlaces internos con anclas (<code>#inicio</code>), navegación clara y pequeños eventos con JavaScript.
+          </p>
+        </article>
+      </div>
+
+      <div class="tabla-envoltorio">
+        <table>
+          <thead>
+            <tr>
+              <th>Concepto</th>
+              <th>Para qué sirve</th>
+              <th>Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>HTML5</td>
+              <td>Definir la estructura y el contenido de la página</td>
+              <td>En práctica</td>
+            </tr>
+            <tr>
+              <td>CSS</td>
+              <td>Aplicar colores, tipografías, bordes y distribución</td>
+              <td>En práctica</td>
+            </tr>
+            <tr>
+              <td>JavaScript</td>
+              <td>Agregar interacciones sencillas al hacer clic o enviar</td>
+              <td>Básico</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </section>
 
-    <section id="practicas" class="bloque">
-      <h2>Lo que estoy practicando</h2>
-      <p>
-        Haciendo páginas sencillas como esta para entender cómo se ordenan las cajas, los estilos
-        y los comportamientos básicos en la web.
-      </p>
+    <section id="notas" class="seccion">
+      <h2>Puntos clave que repaso</h2>
+      <ul class="lista-repaso">
+        <li>Un sitio web está formado por archivos que el navegador interpreta y muestra.</li>
+        <li>Los enlaces internos permiten moverse rápido dentro de la misma página.</li>
+        <li>Mantener limpio el código facilita corregir errores de etiquetas o estilos.</li>
+      </ul>
+    </section>
+
+    <section id="contacto" class="seccion">
+      <h2>Dejar una nota rápida</h2>
+      <form id="form-nota" class="formulario">
+        <label for="nombre-visitante">Tu nombre</label>
+        <input type="text" id="nombre-visitante" name="nombre-visitante" placeholder="Escribe tu nombre" required>
+
+        <label for="comentario">Comentario o observación</label>
+        <textarea id="comentario" name="comentario" rows="3" placeholder="Escribe algo breve..." required></textarea>
+
+        <button type="submit" class="btn-azul">Guardar nota aquí</button>
+      </form>
+      <p id="respuesta-form" class="mensaje-oculto oculto"></p>
     </section>
   </main>
 
   <footer class="pie">
-    <p>Katherine Castillo · Desarrollo de Software</p>
+    <p>Katherine Castillo · Desarrollo de Software · Instituto Superior Tecnológico Cordillera</p>
   </footer>
 
   <script>
-    const botonesTab = document.querySelectorAll(".btn-tab");
-    const bloques = document.querySelectorAll(".bloque");
+    const btnNota = document.getElementById("btn-nota");
+    const recordatorio = document.getElementById("recordatorio");
 
-    botonesTab.forEach((boton) => {
-      boton.addEventListener("click", () => {
-        const objetivo = boton.getAttribute("data-seccion");
-
-        botonesTab.forEach((b) => b.classList.remove("activo"));
-        boton.classList.add("activo");
-
-        bloques.forEach((bloque) => {
-          bloque.classList.toggle("visible", bloque.id === objetivo);
-        });
-      });
+    btnNota.addEventListener("click", () => {
+      recordatorio.classList.toggle("oculta");
     });
 
-    const btnSaludo = document.getElementById("btn-saludo");
-    const notaRapida = document.getElementById("nota-rapida");
+    const formNota = document.getElementById("form-nota");
+    const respuestaForm = document.getElementById("respuesta-form");
 
-    btnSaludo.addEventListener("click", () => {
-      notaRapida.classList.toggle("oculta");
+    formNota.addEventListener("submit", (evento) => {
+      evento.preventDefault();
+      const nombre = document.getElementById("nombre-visitante").value.trim();
+      const texto = document.getElementById("comentario").value.trim();
+
+      if (nombre && texto) {
+        respuestaForm.textContent = `Nota registrada de ${nombre}: "${texto}"`;
+        respuestaForm.classList.remove("oculta");
+        formNota.reset();
+      }
     });
   </script>
 
