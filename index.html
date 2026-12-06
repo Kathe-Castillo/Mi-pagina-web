@@ -8,134 +8,187 @@
 </head>
 <body>
 
-  <header class="cabecera">
-    <h1>Katherine Castillo</h1>
-    <p class="subtitulo">
-      Estudiante de <strong>Desarrollo de Software</strong> · <small>Instituto Superior Tecnológico Cordillera</small>
-    </p>
-    <nav aria-label="Secciones principales">
-      <ul class="menu-nav">
-        <li><a href="#inicio">Inicio</a></li>
-        <li><a href="#temas">Lo del curso</a></li>
-        <li><a href="#notas">Notas</a></li>
-        <li><a href="#contacto">Mensaje</a></li>
-      </ul>
+  <header class="barra-top">
+    <a href="#inicio" class="marca-top">Katherine Castillo</a>
+
+    <nav class="enlaces-top" aria-label="Menú principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#enfoque">Enfoque</a>
+      <a href="#practicas">Prácticas</a>
+      <a href="#preguntas">Notas</a>
+      <a href="#forma-de-ser">Sobre mí</a>
+      <button type="button" id="btn-tono" class="btn-tono">Cambiar azul</button>
     </nav>
   </header>
 
-  <main class="contenedor">
-    <section id="inicio" class="tarjeta-principal">
-      <div>
-        <h2>Hola, soy Katherine</h2>
-        <p>
-          Estoy estudiando <strong>Desarrollo de Software</strong> en el Instituto Superior Tecnológico Cordillera.
-          En esta página voy juntando lo que he ido practicando sobre estructura web, estilos y
-          comportamientos básicos con <mark>HTML5, CSS y JavaScript</mark>.
+  <main class="envoltorio">
+    <!-- PORTADA -->
+    <section id="inicio" class="portada">
+      <div class="portada-izq">
+        <p class="etiqueta-superior">DESARROLLO DE SOFTWARE · IST CORDILLERA</p>
+        <h1>Katherine Castillo</h1>
+        <p class="bajada">
+          Estudiante de Desarrollo de Software en el Instituto Superior Tecnológico Cordillera.
+          Voy armando mis prácticas de programación, bases de datos y desarrollo web paso a paso.
         </p>
-        <p class="texto-apoyo">
-          <em>Aún sigo aprendiendo paso a paso, probando etiquetas, ordenando cajas y viendo cómo responde el navegador.</em>
-        </p>
-        <div class="acciones">
-          <button type="button" id="btn-nota" class="btn-azul">Mostrar recordatorio</button>
-          <a href="#temas" class="btn-borde">Ver temas</a>
+        <div class="botones-portada">
+          <a href="#practicas" class="btn-principal">Ver prácticas</a>
+          <a href="#forma-de-ser" class="btn-suave">Cómo trabajo</a>
         </div>
-        <p id="recordatorio" class="mensaje-oculto oculto">
-          Recordatorio: revisar bien las etiquetas semánticas, enlaces relativos y el orden de las reglas en CSS.
-        </p>
       </div>
 
-      <aside class="panel-lateral">
-        <h3>Resumen rápido</h3>
-        <ul class="lista-simple">
-          <li><strong>Nombre:</strong> Katherine Castillo</li>
-          <li><strong>Carrera:</strong> Desarrollo de Software</li>
-          <li><strong>Institución:</strong> IST Cordillera</li>
-          <li><strong>Base web:</strong> HTML5 + CSS + JS</li>
-        </ul>
+      <aside class="portada-der">
+        <div class="tarjeta-estado">
+          <span class="estado-badge">En curso</span>
+          <h2>Resumen de etapa</h2>
+          <ul class="datos-lista">
+            <li><span>Carrera</span><strong>Desarrollo de Software</strong></li>
+            <li><span>Instituto</span><strong>IST Cordillera</strong></li>
+            <li><span>Enfoque</span><strong>Web, lógica y datos</strong></li>
+            <li><span>Publicación</span><strong>GitHub Pages</strong></li>
+          </ul>
+        </div>
       </aside>
     </section>
 
-    <section id="temas" class="seccion">
-      <h2>Temas del curso que voy aplicando</h2>
-      <p class="descripcion-seccion">
-        Algunos conceptos básicos de la web que aparecen en las prácticas y evaluaciones del módulo.
-      </p>
-
-      <div class="rejilla-cards">
-        <article class="card">
-          <h3>Estructura y etiquetas</h3>
-          <p>
-            Uso de <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>,
-            <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code> y <code>&lt;footer&gt;</code> para organizar el contenido.
-          </p>
-        </article>
-
-        <article class="card">
-          <h3>Estilos y cajas</h3>
-          <p>
-            Manejo de colores en negro y azul, márgenes, rellenos, bordes y distribución flexible con CSS.
-          </p>
-        </article>
-
-        <article class="card">
-          <h3>URLs, enlaces e interacción</h3>
-          <p>
-            Enlaces internos con anclas (<code>#inicio</code>), navegación clara y pequeños eventos con JavaScript.
-          </p>
-        </article>
+    <!-- ENFOQUE Y PROGRESO -->
+    <section id="enfoque" class="panel">
+      <div class="encabezado-panel">
+        <h2>Lo que voy trabajando</h2>
+        <p>Un vistazo sencillo a las áreas que estoy reforzando en clase y por mi cuenta.</p>
       </div>
 
-      <div class="tabla-envoltorio">
-        <table>
-          <thead>
-            <tr>
-              <th>Concepto</th>
-              <th>Para qué sirve</th>
-              <th>Estado</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>HTML5</td>
-              <td>Definir la estructura y el contenido de la página</td>
-              <td>En práctica</td>
-            </tr>
-            <tr>
-              <td>CSS</td>
-              <td>Aplicar colores, tipografías, bordes y distribución</td>
-              <td>En práctica</td>
-            </tr>
-            <tr>
-              <td>JavaScript</td>
-              <td>Agregar interacciones sencillas al hacer clic o enviar</td>
-              <td>Básico</td>
-            </tr>
-          </tbody>
-        </table>
+      <div class="grid-enfoque">
+        <div class="caja-progreso">
+          <div class="progreso-cabecera">
+            <span>HTML5 &amp; CSS3</span>
+            <span>75%</span>
+          </div>
+          <div class="barra-fondo">
+            <div class="barra-relleno" style="width: 75%;"></div>
+          </div>
+          <p>Estructura de páginas, selectores, cajas, enlaces y estilos en negro y azul.</p>
+        </div>
+
+        <div class="caja-progreso">
+          <div class="progreso-cabecera">
+            <span>Lógica y Programación</span>
+            <span>70%</span>
+          </div>
+          <div class="barra-fondo">
+            <div class="barra-relleno" style="width: 70%;"></div>
+          </div>
+          <p>Resolución de problemas, condiciones, estructuras y práctica constante.</p>
+        </div>
+
+        <div class="caja-progreso">
+          <div class="progreso-cabecera">
+            <span>Bases de Datos</span>
+            <span>65%</span>
+          </div>
+          <div class="barra-fondo">
+            <div class="barra-relleno" style="width: 65%;"></div>
+          </div>
+          <p>Organización de tablas, relaciones básicas y consultas de información.</p>
+        </div>
       </div>
     </section>
 
-    <section id="notas" class="seccion">
-      <h2>Puntos clave que repaso</h2>
-      <ul class="lista-repaso">
-        <li>Un sitio web está formado por archivos que el navegador interpreta y muestra.</li>
-        <li>Los enlaces internos permiten moverse rápido dentro de la misma página.</li>
-        <li>Mantener limpio el código facilita corregir errores de etiquetas o estilos.</li>
-      </ul>
+    <!-- PRÁCTICAS CON FILTRO -->
+    <section id="practicas" class="panel">
+      <div class="encabezado-panel">
+        <h2>Prácticas y temas</h2>
+        <p>Filtra por categoría para revisar lo que he ido probando.</p>
+      </div>
+
+      <div class="filtros">
+        <button type="button" class="btn-filtro activo" data-filtro="todos">Todos</button>
+        <button type="button" class="btn-filtro" data-filtro="web">Web</button>
+        <button type="button" class="btn-filtro" data-filtro="codigo">Programación</button>
+        <button type="button" class="btn-filtro" data-filtro="datos">Bases de datos</button>
+      </div>
+
+      <div class="grid-practicas">
+        <article class="tarjeta-practica" data-categoria="web">
+          <span class="tag-cat">Web</span>
+          <h3>Sitio web en GitHub Pages</h3>
+          <p>Publicación de archivos HTML y CSS para abrir la página en el navegador mediante enlace.</p>
+        </article>
+
+        <article class="tarjeta-practica" data-categoria="web">
+          <span class="tag-cat">Web</span>
+          <h3>Interacción básica con JS</h3>
+          <p>Filtros, botones y respuestas sencillas al interactuar con elementos de la página.</p>
+        </article>
+
+        <article class="tarjeta-practica" data-categoria="codigo">
+          <span class="tag-cat">Programación</span>
+          <h3>Ejercicios de lógica</h3>
+          <p>Prácticas para ordenar pasos, validar datos y entender el flujo de ejecución.</p>
+        </article>
+
+        <article class="tarjeta-practica" data-categoria="datos">
+          <span class="tag-cat">Bases de datos</span>
+          <h3>Tablas y consultas</h3>
+          <p>Estructura de entidades, campos y consultas básicas para recuperar registros.</p>
+        </article>
+      </div>
     </section>
 
-    <section id="contacto" class="seccion">
-      <h2>Dejar una nota rápida</h2>
-      <form id="form-nota" class="formulario">
-        <label for="nombre-visitante">Tu nombre</label>
-        <input type="text" id="nombre-visitante" name="nombre-visitante" placeholder="Escribe tu nombre" required>
+    <!-- ACORDEÓN DE NOTAS -->
+    <section id="preguntas" class="panel">
+      <div class="encabezado-panel">
+        <h2>Notas rápidas</h2>
+        <p>Haz clic en cada bloque para abrir o cerrar el detalle.</p>
+      </div>
 
-        <label for="comentario">Comentario o observación</label>
-        <textarea id="comentario" name="comentario" rows="3" placeholder="Escribe algo breve..." required></textarea>
+      <div class="acordeon">
+        <div class="acordeon-item">
+          <button type="button" class="acordeon-btn">¿Qué estoy estudiando actualmente?</button>
+          <div class="acordeon-contenido oculto">
+            <p>Estoy cursando Desarrollo de Software en el Instituto Superior Tecnológico Cordillera, combinando teoría y práctica.</p>
+          </div>
+        </div>
 
-        <button type="submit" class="btn-azul">Guardar nota aquí</button>
-      </form>
-      <p id="respuesta-form" class="mensaje-oculto oculto"></p>
+        <div class="acordeon-item">
+          <button type="button" class="acordeon-btn">¿Cómo se armó esta página?</button>
+          <div class="acordeon-contenido oculto">
+            <p>Está hecha con HTML5 para la estructura, CSS para los estilos oscuros y azules, y JavaScript para los filtros y botones.</p>
+          </div>
+        </div>
+
+        <div class="acordeon-item">
+          <button type="button" class="acordeon-btn">¿Qué sigue en mi práctica?</button>
+          <div class="acordeon-contenido oculto">
+            <p>Seguir haciendo ejercicios, ordenar mejor el código y sumar nuevas prácticas conforme avance el curso.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE MÍ / FORMA DE SER -->
+    <section id="forma-de-ser" class="panel">
+      <div class="encabezado-panel">
+        <h2>Cómo soy y cómo trabajo</h2>
+        <p>Un poco de lo que me define en el día a día y al momento de estudiar o resolver algo.</p>
+      </div>
+
+      <div class="grid-cualidades">
+        <article class="cualidad-card">
+          <h3>Responsable y respetuosa</h3>
+          <p>Me tomo en serio mis compromisos, cuido el trato con los demás y cumplo con lo que me toca hacer.</p>
+        </article>
+
+        <article class="cualidad-card">
+          <h3>Perseverante hasta que salga</h3>
+          <p>Si algo no me sale a la primera, me esfuerzo bastante, reviso y sigo intentando hasta lograrlo.</p>
+        </article>
+
+        <article class="cualidad-card">
+          <h3>Gusto por aprender</h3>
+          <p>Me gusta descubrir cosas nuevas, entender cómo funcionan y seguir mejorando con la práctica.</p>
+        </article>
+      </div>
     </section>
   </main>
 
@@ -144,26 +197,40 @@
   </footer>
 
   <script>
-    const btnNota = document.getElementById("btn-nota");
-    const recordatorio = document.getElementById("recordatorio");
-
-    btnNota.addEventListener("click", () => {
-      recordatorio.classList.toggle("oculta");
+    // Alternar tonalidad azul principal
+    const btnTono = document.getElementById("btn-tono");
+    btnTono.addEventListener("click", () => {
+      document.body.classList.toggle("modo-cian");
     });
 
-    const formNota = document.getElementById("form-nota");
-    const respuestaForm = document.getElementById("respuesta-form");
+    // Filtrar tarjetas de prácticas
+    const botonesFiltro = document.querySelectorAll(".btn-filtro");
+    const tarjetasPractica = document.querySelectorAll(".tarjeta-practica");
 
-    formNota.addEventListener("submit", (evento) => {
-      evento.preventDefault();
-      const nombre = document.getElementById("nombre-visitante").value.trim();
-      const texto = document.getElementById("comentario").value.trim();
+    botonesFiltro.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const valor = btn.getAttribute("data-filtro");
+        botonesFiltro.forEach((b) => b.classList.remove("activo"));
+        btn.classList.add("activo");
 
-      if (nombre && texto) {
-        respuestaForm.textContent = `Nota registrada de ${nombre}: "${texto}"`;
-        respuestaForm.classList.remove("oculta");
-        formNota.reset();
-      }
+        tarjetasPractica.forEach((tarjeta) => {
+          const cat = tarjeta.getAttribute("data-categoria");
+          if (valor === "todos" || cat === valor) {
+            tarjeta.classList.remove("oculta");
+          } else {
+            tarjeta.classList.add("oculta");
+          }
+        });
+      });
+    });
+
+    // Acordeón
+    const botonesAcordeon = document.querySelectorAll(".acordeon-btn");
+    botonesAcordeon.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const contenido = btn.nextElementSibling;
+        contenido.classList.toggle("oculta");
+      });
     });
   </script>
 
